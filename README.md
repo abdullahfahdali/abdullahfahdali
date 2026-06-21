@@ -1,16 +1,51 @@
-## Hi there 👋
+## Hi, I'm Abdullah Fahd Ali 👋
 
-<!--
-**abdullahfahdali/abdullahfahdali** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Electrical Engineering student at FAST-NUCES Islamabad with interests in software development, artificial intelligence, electronics, and engineering design.
 
-Here are some ideas to get you started:
+## Technical Skills
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+* C
+* C++
+* Python
+* HTML
+* CSS
+* JavaScript
+* AutoCAD
+* Proteus
+* Object-Oriented Programming (OOP)
+
+## Featured Projects
+
+### Speak Smart
+
+A web-based platform designed to improve communication and speaking skills through interactive practice.
+
+### Hospital Management System
+
+A C++ project developed using Object-Oriented Programming and File Handling concepts.
+
+### Digital Oscilloscope PCB Design
+
+Oscilloscope schematic and PCB designed using Proteus.
+
+### FAST B-Block CAD Model
+
+AutoCAD-based engineering design and visualization project.
+
+## Experience
+
+* Web Developer Intern — Codistan Ventures Pvt Ltd
+* Private Online Tutor
+
+## Current Interests
+
+* Artificial Intelligence
+* Software Development
+* Web Development
+* PCB Design
+* Engineering Projects
+
+## Contact
+
+LinkedIn: www.linkedin.com/in/abdullah-fahd-950517384
+
